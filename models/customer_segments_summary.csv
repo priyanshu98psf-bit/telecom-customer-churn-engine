@@ -1,0 +1,6 @@
+cluster_id,segment,Customer_Count,Share_Pct,Avg_Tenure_Months,Avg_Monthly_Charges,Avg_Total_Charges,Avg_AddOn_Services,Month_to_Month_Pct,AutoPay_Pct,Actual_Churn_Rate_Pct,Description
+1,High-Risk Customers,1913,27.16,11.8,79.62,931.63,1.85,90.0,27.9,51.12,"Early-tenure customers paying high monthly bills, heavily concentrated on month-to-month contracts."
+3,New Customers,1654,23.48,9.9,31.71,297.58,0.52,73.4,26.5,25.03,"Recently onboarded, low-bill entry customers still establishing service habits."
+2,Price-Sensitive Customers,1388,19.71,46.4,80.84,3650.78,3.12,43.8,54.9,20.53,Established mid-to-long tenure customers paying elevated monthly rates with moderate contract flexibility.
+4,High-Value Customers,1130,16.04,65.3,99.03,6451.97,4.38,16.6,67.0,13.63,"Long-tenure, top cumulative spenders with high monthly value and rich add-on adoption."
+0,Loyal Customers,958,13.6,53.2,28.44,1486.16,0.69,14.9,60.1,3.97,"Long-tenured, low-bill customers with strong contract stability and minimal churn."

@@ -1,0 +1,45 @@
+encoded_feature,business_feature,perm_importance_roc_auc,perm_importance_std,mean_abs_shap
+tenure,tenure,0.10937,0.00718,0.44034
+Contract,Contract,0.10327,0.005,0.48891
+StreamingTV_Yes,StreamingTV,0.0155,0.00379,0.30996
+OnlineBackup_No,OnlineBackup,0.0152,0.0032,0.12834
+avg_monthly_spend,avg_monthly_spend,0.0128,0.00347,0.12702
+MonthlyCharges,MonthlyCharges,0.0004,0.00029,0.00609
+TotalCharges,TotalCharges,0.00024,0.0003,0.01005
+num_add_on_services,num_add_on_services,0.0,0.0,0.0
+MultipleLines_No,MultipleLines,0.0,0.0,0.0
+MultipleLines_No phone service,MultipleLines,0.0,0.0,0.0
+MultipleLines_Yes,MultipleLines,0.0,0.0,0.0
+InternetService_DSL,InternetService,0.0,0.0,0.0
+InternetService_Fiber optic,InternetService,0.0,0.0,0.0
+InternetService_No,InternetService,0.0,0.0,0.0
+OnlineSecurity_No,OnlineSecurity,0.0,0.0,0.0
+OnlineSecurity_No internet service,OnlineSecurity,0.0,0.0,0.0
+OnlineSecurity_Yes,OnlineSecurity,0.0,0.0,0.0
+OnlineBackup_No internet service,OnlineBackup,0.0,0.0,0.0
+OnlineBackup_Yes,OnlineBackup,0.0,0.0,0.0
+DeviceProtection_No,DeviceProtection,0.0,0.0,0.0
+DeviceProtection_No internet service,DeviceProtection,0.0,0.0,0.0
+DeviceProtection_Yes,DeviceProtection,0.0,0.0,0.0
+TechSupport_No,TechSupport,0.0,0.0,0.0
+TechSupport_No internet service,TechSupport,0.0,0.0,0.0
+TechSupport_Yes,TechSupport,0.0,0.0,0.0
+StreamingTV_No,StreamingTV,0.0,0.0,0.0
+StreamingTV_No internet service,StreamingTV,0.0,0.0,0.0
+StreamingMovies_No,StreamingMovies,0.0,0.0,0.0
+StreamingMovies_No internet service,StreamingMovies,0.0,0.0,0.0
+StreamingMovies_Yes,StreamingMovies,0.0,0.0,0.0
+PaymentMethod_Bank transfer (automatic),PaymentMethod,0.0,0.0,0.0
+PaymentMethod_Credit card (automatic),PaymentMethod,0.0,0.0,0.0
+PaymentMethod_Electronic check,PaymentMethod,0.0,0.0,0.0
+PaymentMethod_Mailed check,PaymentMethod,0.0,0.0,0.0
+SeniorCitizen,SeniorCitizen,0.0,0.0,0.0
+gender,gender,0.0,0.0,0.0
+Partner,Partner,0.0,0.0,0.0
+Dependents,Dependents,0.0,0.0,0.0
+PhoneService,PhoneService,0.0,0.0,0.0
+PaperlessBilling,PaperlessBilling,0.0,0.0,0.0
+is_new_customer,is_new_customer,0.0,0.0,0.0
+has_security_or_support,has_security_or_support,0.0,0.0,0.0
+is_auto_pay,is_auto_pay,0.0,0.0,0.0
+charge_diff,charge_diff,-0.00159,0.00215,0.10227

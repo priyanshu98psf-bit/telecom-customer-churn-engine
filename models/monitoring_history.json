@@ -1,0 +1,142 @@
+[
+  {
+    "timestamp": "2026-12-03T15:12:35Z",
+    "batch_name": "held_out_test_baseline",
+    "active_version": "v1.0.0",
+    "model_name": "HistGradientBoosting (Balanced)",
+    "prediction_distribution": {
+      "n_customers": 1409,
+      "mean_prob_pct": 40.43,
+      "median_prob_pct": 36.51,
+      "high_risk_count": 368,
+      "high_risk_pct": 26.12,
+      "medium_risk_count": 350,
+      "medium_risk_pct": 24.84,
+      "low_risk_count": 691,
+      "low_risk_pct": 49.04
+    },
+    "baseline_prediction_distribution": {
+      "n_samples": 1409,
+      "mean_prob_pct": 40.99,
+      "median_prob_pct": 38.0,
+      "low_risk_pct": 48.12,
+      "medium_risk_pct": 23.49,
+      "high_risk_pct": 28.39
+    },
+    "performance_status": "Healthy",
+    "performance_metrics": {
+      "Accuracy": 0.77,
+      "Precision": 0.5512,
+      "Recall": 0.8058,
+      "F1_Score": 0.6546,
+      "ROC_AUC": 0.8657,
+      "PR_AUC": 0.7177
+    },
+    "drift_summary": {
+      "overall_status": "Healthy (No Significant Drift)",
+      "sample_size": 1409,
+      "features_checked": 14,
+      "significant_drift_count": 0,
+      "moderate_drift_count": 0,
+      "significant_drift_features": [],
+      "moderate_drift_features": [],
+      "max_psi": 0.0069
+    }
+  },
+  {
+    "timestamp": "2026-12-06T14:44:53Z",
+    "batch_name": "sample_retraining_100.csv",
+    "active_version": "v1.0.0",
+    "model_name": "HistGradientBoosting (Balanced)",
+    "prediction_distribution": {
+      "n_customers": 100,
+      "mean_prob_pct": 42.12,
+      "median_prob_pct": 37.47,
+      "high_risk_count": 29,
+      "high_risk_pct": 29.0,
+      "medium_risk_count": 22,
+      "medium_risk_pct": 22.0,
+      "low_risk_count": 49,
+      "low_risk_pct": 49.0
+    },
+    "baseline_prediction_distribution": {
+      "n_samples": 1409,
+      "mean_prob_pct": 40.99,
+      "median_prob_pct": 38.0,
+      "low_risk_pct": 48.12,
+      "medium_risk_pct": 23.49,
+      "high_risk_pct": 28.39
+    },
+    "performance_status": "Healthy",
+    "performance_metrics": {
+      "Accuracy": 0.72,
+      "Precision": 0.4884,
+      "Recall": 0.7778,
+      "F1_Score": 0.6,
+      "ROC_AUC": 0.8285,
+      "PR_AUC": 0.7129
+    },
+    "drift_summary": {
+      "overall_status": "Moderate Drift Detected",
+      "sample_size": 100,
+      "features_checked": 14,
+      "significant_drift_count": 0,
+      "moderate_drift_count": 3,
+      "significant_drift_features": [],
+      "moderate_drift_features": [
+        "avg_monthly_spend",
+        "MonthlyCharges",
+        "num_add_on_services"
+      ],
+      "max_psi": 0.1434
+    }
+  },
+  {
+    "timestamp": "2026-12-08T13:18:31Z",
+    "batch_name": "sample_retraining_100.csv",
+    "active_version": "v1.0.0",
+    "model_name": "HistGradientBoosting (Balanced)",
+    "prediction_distribution": {
+      "n_customers": 100,
+      "mean_prob_pct": 42.12,
+      "median_prob_pct": 37.47,
+      "high_risk_count": 29,
+      "high_risk_pct": 29.0,
+      "medium_risk_count": 22,
+      "medium_risk_pct": 22.0,
+      "low_risk_count": 49,
+      "low_risk_pct": 49.0
+    },
+    "baseline_prediction_distribution": {
+      "n_samples": 1409,
+      "mean_prob_pct": 40.99,
+      "median_prob_pct": 38.0,
+      "low_risk_pct": 48.12,
+      "medium_risk_pct": 23.49,
+      "high_risk_pct": 28.39
+    },
+    "performance_status": "Healthy",
+    "performance_metrics": {
+      "Accuracy": 0.72,
+      "Precision": 0.4884,
+      "Recall": 0.7778,
+      "F1_Score": 0.6,
+      "ROC_AUC": 0.8285,
+      "PR_AUC": 0.7129
+    },
+    "drift_summary": {
+      "overall_status": "Moderate Drift Detected",
+      "sample_size": 100,
+      "features_checked": 14,
+      "significant_drift_count": 0,
+      "moderate_drift_count": 3,
+      "significant_drift_features": [],
+      "moderate_drift_features": [
+        "avg_monthly_spend",
+        "MonthlyCharges",
+        "num_add_on_services"
+      ],
+      "max_psi": 0.1434
+    }
+  }
+]

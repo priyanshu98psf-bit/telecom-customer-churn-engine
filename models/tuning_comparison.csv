@@ -1,0 +1,11 @@
+Model,Stage,Search,CV_Recall,CV_F1,CV_ROC_AUC,Accuracy,Precision,Recall,F1_Score,ROC_AUC,PR_AUC,Train_ROC_AUC,Overfit_Gap_AUC,Train_Time_s
+Logistic Regression (Balanced),Before (Baseline),-,0.7973,0.6285,0.8454,0.7395,0.5061,0.7754,0.6125,0.8418,0.6324,0.8494,0.0076,0.088
+Logistic Regression (Balanced),After (Tuned),GridSearchCV,0.7953,0.6287,0.8456,0.7374,0.5035,0.7754,0.6105,0.8411,0.6276,0.8496,0.0085,0.077
+Random Forest (Balanced),Before (Baseline),-,0.79,0.6241,0.8447,0.7495,0.5184,0.7914,0.6265,0.8398,0.6474,0.8688,0.029,1.11
+Random Forest (Balanced),After (Tuned),RandomizedSearchCV,0.7933,0.6303,0.8476,0.7544,0.5246,0.7968,0.6327,0.8442,0.6585,0.8743,0.0301,1.571
+HistGradientBoosting (Balanced),Before (Baseline),-,0.808,0.6371,0.8478,0.7466,0.5147,0.7941,0.6246,0.8437,0.6604,0.8714,0.0277,0.92
+HistGradientBoosting (Balanced),After (Tuned),GridSearchCV,0.7933,0.6347,0.8485,0.7502,0.5194,0.7888,0.6263,0.8443,0.6564,0.8817,0.0374,1.15
+XGBoost (Weighted),Before (Baseline),-,0.8047,0.6306,0.8494,0.7395,0.506,0.7941,0.6181,0.8469,0.6599,0.8697,0.0227,1.47
+XGBoost (Weighted),After (Tuned),RandomizedSearchCV,0.8134,0.6341,0.8501,0.7424,0.5093,0.8048,0.6238,0.8471,0.6646,0.8647,0.0176,3.333
+LightGBM (Balanced),Before (Baseline),-,0.7946,0.6349,0.8478,0.7523,0.522,0.7941,0.6299,0.846,0.6624,0.8818,0.0358,0.156
+LightGBM (Balanced),After (Tuned),RandomizedSearchCV,0.802,0.6309,0.85,0.7445,0.512,0.7968,0.6234,0.847,0.6653,0.8689,0.0218,0.174

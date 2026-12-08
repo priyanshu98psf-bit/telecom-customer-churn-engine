@@ -1,0 +1,27 @@
+# Core Data Manipulation & Math
+numpy
+pandas==2.3.3  # Pinned for Windows Application Control compatibility on Python 3.14
+scipy
+
+# Data Visualization (EDA & Evaluation Charts)
+matplotlib
+seaborn
+plotly
+
+# Machine Learning & Class Imbalance Handling
+scikit-learn
+xgboost
+lightgbm
+# catboost  # Blocked on Windows Python 3.14 by Application Control policy on _catboost.pyd
+imbalanced-learn
+joblib
+
+# Model Explainability (Why a customer might churn)
+shap
+
+# Interactive Jupyter Notebooks
+jupyter
+ipykernel
+
+# Interactive Web Dashboard
+streamlit

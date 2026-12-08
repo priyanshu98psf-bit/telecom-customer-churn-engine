@@ -1,0 +1,84 @@
+{
+  "created_at": "2026-12-08T13:19:32Z",
+  "reference_rows": 5634,
+  "numeric_stats": {
+    "tenure": {
+      "mean": 32.4851,
+      "std": 24.5687,
+      "median": 29.0
+    },
+    "MonthlyCharges": {
+      "mean": 64.93,
+      "std": 30.1381,
+      "median": 70.5
+    },
+    "TotalCharges": {
+      "mean": 2299.3347,
+      "std": 2279.2043,
+      "median": 1394.925
+    },
+    "avg_monthly_spend": {
+      "mean": 64.9381,
+      "std": 30.2249,
+      "median": 70.5887
+    },
+    "charge_diff": {
+      "mean": -0.0082,
+      "std": 2.5986,
+      "median": 0.0
+    },
+    "num_add_on_services": {
+      "mean": 2.058,
+      "std": 1.8547,
+      "median": 2.0
+    }
+  },
+  "categorical_proportions": {
+    "Contract": {
+      "Month-to-month": 0.5506,
+      "Two year": 0.2412,
+      "One year": 0.2082
+    },
+    "InternetService": {
+      "Fiber optic": 0.4407,
+      "DSL": 0.3438,
+      "No": 0.2155
+    },
+    "PaymentMethod": {
+      "Electronic check": 0.3356,
+      "Mailed check": 0.2283,
+      "Bank transfer (automatic)": 0.2208,
+      "Credit card (automatic)": 0.2153
+    },
+    "OnlineSecurity": {
+      "No": 0.4965,
+      "Yes": 0.2881,
+      "No internet service": 0.2155
+    },
+    "TechSupport": {
+      "No": 0.4918,
+      "Yes": 0.2927,
+      "No internet service": 0.2155
+    },
+    "PaperlessBilling": {
+      "Yes": 0.5912,
+      "No": 0.4088
+    },
+    "Partner": {
+      "No": 0.5156,
+      "Yes": 0.4844
+    },
+    "Dependents": {
+      "No": 0.702,
+      "Yes": 0.298
+    }
+  },
+  "prediction_baseline": {
+    "n_samples": 1409,
+    "mean_prob_pct": 44.52,
+    "median_prob_pct": 40.66,
+    "low_risk_pct": 35.27,
+    "medium_risk_pct": 38.33,
+    "high_risk_pct": 26.4
+  }
+}
