@@ -56,16 +56,17 @@ catboost_info/
 
 # ================================
 # Raw/Processed Datasets & Backups
-# Reason for ignoring data/raw/* and data/processed/*:
-#   In ML projects, raw and processed datasets (including data/raw/Telco-Customer-Churn.csv)
+# Reason for ignoring data/raw/* and other data/processed/* files:
+#   In ML projects, large raw datasets (including data/raw/Telco-Customer-Churn.csv)
 #   are excluded from Git to avoid bloating repository history and to follow
 #   data-privacy/reproducibility practices. The dataset source URL is documented
 #   in README.md so anyone can re-download it.
-# Note: Trained artifacts & visualizations inside models/ are tracked here so
-#   the Streamlit dashboard runs immediately after cloning.
+# Note: data/processed/telco_churn_cleaned.csv and trained artifacts in models/
+#   are tracked so the Streamlit dashboard works immediately upon deployment.
 # ================================
 data/raw/*
 !data/raw/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
+!data/processed/telco_churn_cleaned.csv
 backups/
